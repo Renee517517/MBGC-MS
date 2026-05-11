@@ -83,7 +83,6 @@ data/
 `-- Toy_Density_NonSpherical.mat
 ```
 
-如果公开仓库中不方便直接提供数据集，请在 `data/README.md` 中说明数据来源、文件名以及变量格式。
 
 ## 运行方法
 
